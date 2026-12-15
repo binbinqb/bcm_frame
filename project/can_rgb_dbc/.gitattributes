@@ -1,0 +1,2 @@
+generated/*.c text eol=crlf
+generated/*.h text eol=crlf

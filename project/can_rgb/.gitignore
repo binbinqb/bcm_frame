@@ -1,0 +1,10 @@
+Debug/
+Release/
+*.uvguix.*
+*.uvoptx
+__pycache__/
+log/bench_*.json
+log/build_*.txt
+log/download_*.txt
+
+log/

@@ -1,0 +1,43 @@
+{
+  "ecu": "BCM",
+  "channels": [
+    {
+      "channel": 0,
+      "dbc": "can0.dbc",
+      "bitrate": 250000,
+      "tx_mailboxes": "auto",
+      "messages": {
+        "LedStatus": {
+          "period_ms": 100,
+          "event": true,
+          "initial": {
+            "Red": 0,
+            "Green": 0,
+            "Blue": 0
+          }
+        }
+      }
+    },
+    {
+      "channel": 1,
+      "dbc": "can1.dbc",
+      "bitrate": 500000,
+      "tx_mailboxes": "auto",
+      "messages": {
+        "ButtonsCmd": {
+          "timeout_ms": 500,
+          "initial": {
+            "Btn1": 0,
+            "Btn2": 0,
+            "Btn3": 0
+          },
+          "substitute": {
+            "Btn1": 0,
+            "Btn2": 0,
+            "Btn3": 0
+          }
+        }
+      }
+    }
+  ]
+}

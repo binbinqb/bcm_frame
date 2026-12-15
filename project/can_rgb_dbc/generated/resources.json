@@ -1,0 +1,29 @@
+[
+  {
+    "channel": 0,
+    "rx": {},
+    "placeholder": true,
+    "tx": [
+      1,
+      2
+    ],
+    "used": 3,
+    "free": 13,
+    "rx_capacity": 14,
+    "periodic_percent": 0.524
+  },
+  {
+    "channel": 1,
+    "rx": {
+      "ButtonsCmd": 0
+    },
+    "placeholder": false,
+    "tx": [
+      1
+    ],
+    "used": 2,
+    "free": 14,
+    "rx_capacity": 14,
+    "periodic_percent": 0.0
+  }
+]
