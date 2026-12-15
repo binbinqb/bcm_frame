@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "mode": "bench",
+  "verified": false,
+  "note": "台架端口夹具：只用于让 T13 的快照/意图/仲裁/提交在台架 DBC 上可测。正式矩阵到位后换输入，不改生成器。",
+  "tasks": [
+    { "name": "body", "runnables": ["body_run"] }
+  ],
+  "bindings": [
+    { "binding": "BENCH_CMD_tx", "on_commit": "request" }
+  ],
+  "ports": [
+    { "name": "bench_mode", "dir": "rx", "binding": "BENCH_STATUS_rx", "signal": "SigLeEnum",
+      "kind": "ENUM_RAW", "task": "body" },
+    { "name": "bench_u16", "dir": "rx", "binding": "BENCH_STATUS_rx", "signal": "SigBeU16",
+      "kind": "PHYS_MILLI", "unit": "mV", "task": "body" },
+    { "name": "cmd_mode", "dir": "tx", "binding": "BENCH_CMD_tx", "signal": "CmdEnum",
+      "kind": "ENUM_RAW",
+      "writers": [ { "role": "APP" }, { "role": "OVERRIDE", "lease_ms": 2000 } ] },
+    { "name": "cmd_scaled", "dir": "tx", "binding": "BENCH_CMD_tx", "signal": "CmdScaled",
+      "kind": "PHYS_MILLI", "unit": "mV" },
+
+    { "name": "local_key1", "dir": "rx", "backend": "iohwab", "io_signal": "LocalKey1",
+      "kind": "BOOL", "task": "body" },
+    { "name": "local_key2", "dir": "rx", "backend": "iohwab", "io_signal": "LocalKey2",
+      "kind": "BOOL", "task": "body" },
+    { "name": "local_key3", "dir": "rx", "backend": "iohwab", "io_signal": "LocalKey3",
+      "kind": "BOOL", "task": "body" },
+    { "name": "local_poti", "dir": "rx", "backend": "iohwab", "io_signal": "LocalPoti",
+      "kind": "PHYS_MILLI", "unit": "V", "task": "body" },
+
+    { "name": "local_led_r", "dir": "tx", "backend": "iohwab", "io_signal": "LocalLedR",
+      "kind": "BOOL",
+      "writers": [ { "role": "APP" }, { "role": "OVERRIDE", "lease_ms": 2000 } ] },
+    { "name": "local_led_g", "dir": "tx", "backend": "iohwab", "io_signal": "LocalLedG",
+      "kind": "BOOL",
+      "writers": [ { "role": "APP" }, { "role": "OVERRIDE", "lease_ms": 2000 } ] },
+    { "name": "local_led_b", "dir": "tx", "backend": "iohwab", "io_signal": "LocalLedB",
+      "kind": "BOOL",
+      "writers": [ { "role": "APP" } ] }
+  ]
+}

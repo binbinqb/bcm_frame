@@ -1,0 +1,9 @@
+connect
+r
+h
+loadfile Release/hal_evk.hex
+verifybin Release/hal_evk.bin 0x00000000
+r
+g
+exit
+

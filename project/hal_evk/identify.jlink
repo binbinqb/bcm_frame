@@ -1,0 +1,4 @@
+connect
+mem32 0xE000ED00 1
+mem32 0 2
+exit

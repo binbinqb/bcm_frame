@@ -1,0 +1,54 @@
+{
+  "cantools_version": "42.0.3",
+  "checks": [
+    "位宽上下界（signed/unsigned）",
+    "x1000 定点可表示（scale/offset）",
+    "int64 中间值 + int32 结果容量",
+    "占用位集合不重叠（Motorola 锯齿）",
+    "限定名与 C 标识符碰撞",
+    "枚举一致（语义输入提供时）",
+    "join 完整性 / 未知字段拒绝",
+    "多路复用/浮点/无符号 32 位明确拒绝"
+  ],
+  "counts": {
+    "bindings": 3,
+    "layouts": 2,
+    "signals": 9,
+    "with_initial": 4,
+    "with_invalid": 2
+  },
+  "input": {
+    "dbc": {
+      "path": "src/cfg/platform/dbc/bench.dbc",
+      "sha256": "c123faec1b21690435cd7614f4d72d7e791a1178c32f6a03680a2f83a793d625"
+    },
+    "map": [
+      "BENCH_STATUS:rx=0x0100@BENCH_STATUS_rx",
+      "BENCH_CMD:tx=0x0201@BENCH_CMD_tx",
+      "BENCH_CMD:rx=0x0101@BENCH_CMD_rx"
+    ],
+    "semantics": {
+      "path": "src/cfg/platform/dbc/bench_semantics.json",
+      "sha256": "dd9e57d180119e31d1fdf6d0e6261135404d916d8971fa9cfec19227a0adb9b4"
+    }
+  },
+  "mode": "bench",
+  "network": "bench",
+  "notes": [
+    "位布局只在 codec 生成物里；本表不含 start_bit/length/端序（T12 评审 P0-1）",
+    "初值由类型化对象给出，codec 的 _init() 只是 memset(0)（T12 评审 P0-2）",
+    "台架模式（verified=false）的 initial=0/has_initial=0 不可用于量产验收",
+    "scale/offset 经 cantools 解析为 float；DBC 十进制原文的精度不保证逐位保留"
+  ],
+  "outputs": {
+    "cfg_sig.c": "ef7180534eabc34ec009477d7b8e67facff57ccf40a4b77fa3e919526b396bfd",
+    "cfg_sig.h": "2589d8c33abdda8640c0b2c5521789ccb403fac596a51b05c2819800cb8f21c0",
+    "sig-model.json": "dac7d5e6139f640cc701df04355a572dac5e8bcb32070a82f02196de02b0e0d8",
+    "sig_codec.h": "147fb148f9167126d3a7dcc0990015bcaf844118c93cf692171db51625326777",
+    "sig_ext.c": "e31f736f1836933c375227ad09abc8cfa62966fb29803e9682cc1422020feb8f",
+    "sig_ext.h": "c6f43875d163476d70300cbb27a1df4c9766f265658aa29d65b641c835fb8058"
+  },
+  "tool": "gen_signals.py",
+  "tool_version": "1.1.0",
+  "verified": false
+}

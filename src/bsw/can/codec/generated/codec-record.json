@@ -1,0 +1,22 @@
+{
+  "command": "python -m cantools generate_c_source -e utf-8 --no-floating-point-numbers --database-name bench_codec -o <out> src/cfg/platform/dbc/bench.dbc",
+  "input": {
+    "path": "src/cfg/platform/dbc/bench.dbc",
+    "sha256": "c123faec1b21690435cd7614f4d72d7e791a1178c32f6a03680a2f83a793d625"
+  },
+  "newline": "CRLF（.gitattributes: *.c/*.h eol=crlf）；record 自身 LF",
+  "notes": [
+    "生成时刻已从文件头移除：同一输入必须逐字节一致（--check 可验证）",
+    "pack/unpack 与结构体不含浮点（保存总线原始值，缩放元数据在注释里）",
+    "已删除 *_is_in_phys_range(double)：本项目工程量是 x1000 定点，这几个函数是唯一的 double 入口；不靠链接器裁剪，生成期直接移除",
+    "正式通信矩阵到位后只换 DBC 与 --name，不改本脚本"
+  ],
+  "outputs": {
+    "bench_codec.c": "e4a7f349ea1a4fda61be12e514dc37a761c1610c9b097ea5f2e73ffcc734f0e9",
+    "bench_codec.h": "97e798ad7cb23861a0e7e54593b02cb6a46b0199a77ddd721da1c21e2373752c"
+  },
+  "tool": "cantools",
+  "version": "42.0.3",
+  "wrapper": "scripts/gen_codec.py",
+  "wrapper_version": "1.1.0"
+}

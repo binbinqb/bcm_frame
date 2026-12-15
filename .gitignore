@@ -1,0 +1,18 @@
+# Local documentation and workspace state
+/doc/
+/.workbuddy/
+/project/hal_evk/log/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+__MACOSX/
+*.uvguix.*
+/project/*/Debug/
+/project/*/Release/
+/project/*/build/
+
+# Local vendor distributions and chip manuals
+/src/cpu/CVM014x/CVA_MCU_SDK_M01xx*/
+/src/cpu/CVM014x/mcu-doc/

@@ -1,0 +1,266 @@
+{
+  "bindings": [
+    {
+      "dir": "rx",
+      "index": 0,
+      "layout": 0,
+      "name": "BENCH_STATUS_rx",
+      "pdu": 256
+    },
+    {
+      "dir": "tx",
+      "index": 1,
+      "layout": 1,
+      "name": "BENCH_CMD_tx",
+      "pdu": 513
+    },
+    {
+      "dir": "rx",
+      "index": 2,
+      "layout": 1,
+      "name": "BENCH_CMD_rx",
+      "pdu": 257
+    }
+  ],
+  "cantools_version": "42.0.3",
+  "db_name": "bench_codec",
+  "layouts": [
+    {
+      "first_sig": 0,
+      "frame_len": 8,
+      "index": 0,
+      "name": "BENCH_STATUS",
+      "sig_num": 5,
+      "snake": "bench_status"
+    },
+    {
+      "first_sig": 5,
+      "frame_len": 8,
+      "index": 1,
+      "name": "BENCH_CMD",
+      "sig_num": 4,
+      "snake": "bench_cmd"
+    }
+  ],
+  "mode": "bench",
+  "network": "bench",
+  "signals": [
+    {
+      "choices": [],
+      "ctype": "uint8_t",
+      "frame": "BENCH_STATUS",
+      "has_initial": true,
+      "has_invalid": false,
+      "hi": 255,
+      "index": 0,
+      "initial": 5,
+      "invalid": 0,
+      "key": "BENCH_STATUS.SigLeU8",
+      "length": 8,
+      "lo": 0,
+      "name": "SigLeU8",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "sig_le_u8"
+    },
+    {
+      "choices": [
+        [
+          0,
+          "Off"
+        ],
+        [
+          1,
+          "On"
+        ],
+        [
+          2,
+          "Error"
+        ],
+        [
+          3,
+          "Invalid"
+        ]
+      ],
+      "ctype": "uint8_t",
+      "frame": "BENCH_STATUS",
+      "has_initial": false,
+      "has_invalid": true,
+      "hi": 15,
+      "index": 1,
+      "initial": 0,
+      "invalid": 3,
+      "key": "BENCH_STATUS.SigLeEnum",
+      "length": 4,
+      "lo": 0,
+      "name": "SigLeEnum",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "sig_le_enum"
+    },
+    {
+      "choices": [],
+      "ctype": "uint16_t",
+      "frame": "BENCH_STATUS",
+      "has_initial": true,
+      "has_invalid": false,
+      "hi": 65535,
+      "index": 2,
+      "initial": 4660,
+      "invalid": 0,
+      "key": "BENCH_STATUS.SigBeU16",
+      "length": 16,
+      "lo": 0,
+      "name": "SigBeU16",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "sig_be_u16"
+    },
+    {
+      "choices": [],
+      "ctype": "int16_t",
+      "frame": "BENCH_STATUS",
+      "has_initial": true,
+      "has_invalid": false,
+      "hi": 2047,
+      "index": 3,
+      "initial": -100,
+      "invalid": 0,
+      "key": "BENCH_STATUS.SigLeS12",
+      "length": 12,
+      "lo": -2048,
+      "name": "SigLeS12",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": true,
+      "snake": "sig_le_s12"
+    },
+    {
+      "choices": [],
+      "ctype": "int16_t",
+      "frame": "BENCH_STATUS",
+      "has_initial": false,
+      "has_invalid": false,
+      "hi": 32767,
+      "index": 4,
+      "initial": 0,
+      "invalid": 0,
+      "key": "BENCH_STATUS.SigBeS16",
+      "length": 16,
+      "lo": -32768,
+      "name": "SigBeS16",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": true,
+      "snake": "sig_be_s16"
+    },
+    {
+      "choices": [],
+      "ctype": "uint8_t",
+      "frame": "BENCH_CMD",
+      "has_initial": false,
+      "has_invalid": false,
+      "hi": 255,
+      "index": 5,
+      "initial": 0,
+      "invalid": 0,
+      "key": "BENCH_CMD.CmdU8",
+      "length": 8,
+      "lo": 0,
+      "name": "CmdU8",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "cmd_u8"
+    },
+    {
+      "choices": [],
+      "ctype": "int16_t",
+      "frame": "BENCH_CMD",
+      "has_initial": false,
+      "has_invalid": false,
+      "hi": 32767,
+      "index": 6,
+      "initial": 0,
+      "invalid": 0,
+      "key": "BENCH_CMD.CmdS16",
+      "length": 16,
+      "lo": -32768,
+      "name": "CmdS16",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": true,
+      "snake": "cmd_s16"
+    },
+    {
+      "choices": [],
+      "ctype": "uint8_t",
+      "frame": "BENCH_CMD",
+      "has_initial": true,
+      "has_invalid": false,
+      "hi": 255,
+      "index": 7,
+      "initial": 20,
+      "invalid": 0,
+      "key": "BENCH_CMD.CmdScaled",
+      "length": 8,
+      "lo": 0,
+      "name": "CmdScaled",
+      "offset_milli": -10000,
+      "scale_den": 2,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "cmd_scaled"
+    },
+    {
+      "choices": [
+        [
+          0,
+          "Idle"
+        ],
+        [
+          1,
+          "Start"
+        ],
+        [
+          2,
+          "Stop"
+        ],
+        [
+          3,
+          "Reset"
+        ]
+      ],
+      "ctype": "uint8_t",
+      "frame": "BENCH_CMD",
+      "has_initial": false,
+      "has_invalid": true,
+      "hi": 15,
+      "index": 8,
+      "initial": 0,
+      "invalid": 3,
+      "key": "BENCH_CMD.CmdEnum",
+      "length": 4,
+      "lo": 0,
+      "name": "CmdEnum",
+      "offset_milli": 0,
+      "scale_den": 1,
+      "scale_num": 1,
+      "signed": false,
+      "snake": "cmd_enum"
+    }
+  ],
+  "tool": "gen_signals.py",
+  "tool_version": "1.2.0",
+  "verified": false
+}

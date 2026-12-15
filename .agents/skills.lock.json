@@ -1,0 +1,105 @@
+[
+  {
+    "repo": "multica-ai/andrej-karpathy-skills",
+    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "license": "MIT",
+    "skills": {
+      "karpathy-guidelines": "skills/karpathy-guidelines"
+    },
+    "sha256": {
+      "karpathy-guidelines/NOTICE": "e0cbebe7feb3f452d4f3af4c310ab8dcad8f7e38f871189f9350b1a2d80da8dd",
+      "karpathy-guidelines/SKILL.md": "6e22cc54cb02a5e98ae42d06d9d7292db0c1b43894831b32879beb0166b2aea7"
+    }
+  },
+  {
+    "repo": "LeonardNJU/code-humanizer",
+    "commit": "8ffe07b2f1301f4285c9ccaed387bd203ff6ef4c",
+    "license": "MIT",
+    "skills": {
+      "code-humanizer": "."
+    },
+    "sha256": {
+      "code-humanizer/LICENSE": "2d899aabbce4dbbeed187ebbd7eff183f81fc442dcb86763b0b4e0201da49a18",
+      "code-humanizer/SKILL.md": "41680d7990ba220bedba46e81dab9075194f3fbb2043509cd752abc1c9c91b26"
+    }
+  },
+  {
+    "repo": "iharhl/embedded-agent-skills",
+    "commit": "33f9ebaa9d3be55ef97823273b223762c4ab3e50",
+    "license": "MIT",
+    "skills": {
+      "code-simplification-embedded": "skills/code-simplification-embedded",
+      "grilling-embedded": "skills/grilling-embedded",
+      "implement-embedded": "skills/implement-embedded",
+      "memory-optimization-embedded": "skills/memory-optimization-embedded",
+      "rethink-embedded": "skills/rethink-embedded",
+      "review-embedded": "skills/review-embedded"
+    },
+    "sha256": {
+      "code-simplification-embedded/agents/openai.yaml": "8c477027106fe23b41e61a18a968cb3fb3ed5d1624a3412a330080a8b27d70b3",
+      "code-simplification-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "code-simplification-embedded/SKILL.md": "a8683e4e18d1e9f92f0a232724ed2d69b60f90a0132ef26a301af24117c91b81",
+      "grilling-embedded/agents/openai.yaml": "67044f87467e00b621f10268644c28fcb7d9a004afa53dcb6cdcc17c130461ae",
+      "grilling-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "grilling-embedded/SKILL.md": "bc14def9f0abee99befb885d311e2cbd1f8c9f627bb707b3f88826f266e239dc",
+      "implement-embedded/agents/openai.yaml": "f07e215e7fe3efe70696090dac8a5046a94c359e61ea319a2aa8f2314ffd45e1",
+      "implement-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "implement-embedded/SKILL.md": "f904dfd2389d5a681d6f32887e95b91c0108ab54d44cff1dadad50285fffa9a4",
+      "memory-optimization-embedded/agents/openai.yaml": "ff63f66bc55dce359358d3a8cf3cb3b971bfa4deb692cb0e70541b6d6aee7435",
+      "memory-optimization-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "memory-optimization-embedded/SKILL.md": "62c4f3ead2b23178af1afcb2e33edb53e0f1ec92ce01d58771b826d10e5e0dfa",
+      "rethink-embedded/agents/openai.yaml": "4cbfe5cbddb05e6945ab5b1e5c9463220dbe99a3cb9077d0eaca3204c184fa9a",
+      "rethink-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "rethink-embedded/SKILL.md": "fac245813ef6436e96a9767063d9ec9b401d7d72478a254b9854c28d227507ea",
+      "review-embedded/agents/openai.yaml": "30757521b60468e83da91702bc8363d0f20a5fd09353d561b19bc0ba799a3e07",
+      "review-embedded/LICENSE": "ee5474fbf192c4bf231dfda879d4e8ecd5cad5021dc860fd8bff94011a679260",
+      "review-embedded/SKILL.md": "bffd26fe48d13e08f71743e46ea2296094ba787690f7be056c0d39487aa795a5"
+    }
+  },
+  {
+    "repo": "rovinax/embedded-skills",
+    "commit": "022ce31b469b1a1d0c1261c2c8d0f3e07b2c0bbc",
+    "license": "MIT",
+    "skills": {
+      "embedded-architecture": "skills/embedded-architecture",
+      "embedded-cstyle": "skills/embedded-cstyle",
+      "embedded-documentation": "skills/embedded-documentation",
+      "embedded-driver-design": "skills/embedded-driver-design",
+      "embedded-isr-design": "skills/embedded-isr-design",
+      "embedded-rtos-design": "skills/embedded-rtos-design"
+    },
+    "sha256": {
+      "embedded-architecture/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-architecture/SKILL.md": "565a0a581171c73f41621357a023ad62f80b468700a661db04baa893a18acbea",
+      "embedded-cstyle/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-cstyle/SKILL.md": "32352b58bab87a536bdb14a56437748aafde04cd40b57f98c0ac8a152625d721",
+      "embedded-documentation/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-documentation/SKILL.md": "b80bfc7e79845153a50ccec1a0f9e03972b7c31927621219167134e561f9e719",
+      "embedded-driver-design/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-driver-design/SKILL.md": "633748304296ccb8e772425a7b64fedbea07c9cc14b324cc39ad9bc997886db7",
+      "embedded-isr-design/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-isr-design/SKILL.md": "047803f8bb610769786c76cf9c3c9e99eb6ab428431ad1d8a2967e39b0c90f23",
+      "embedded-rtos-design/LICENSE": "817537cfe50f52d3ab5674091ab5f7f662a93711fa4ba72d04503815879d381f",
+      "embedded-rtos-design/SKILL.md": "894e75a646c44e54447933cd67c494e9a6712529b82837da962893f19afdb0d6"
+    }
+  },
+  {
+    "repo": "wangbh030722/mao-dialectics",
+    "commit": "c1fa670c7917e405027fdbee3ffb17ba58c96c34",
+    "license": "MIT",
+    "skills": {
+      "mao-dialectics": "."
+    },
+    "sha256": {
+      "mao-dialectics/SKILL.md": "a44b02343aff40ffc74b32443a8420f02af6389bf8b8a09ed3243b4fb2360f1e",
+      "mao-dialectics/LICENSE": "b1062306cc80a89dcba10d6af0e33bb1faafde36009ec16e8122ed2d26eaa8a8",
+      "mao-dialectics/agents/openai.yaml": "33386836d8d0b754585f60e94572719b78dda892f3525b174aa2d750597261fe",
+      "mao-dialectics/assets/banner.png": "28f2f8b4ea16ea19c6e3fb76acb8793ac5ce9242cf0932eb0602ba097df02210",
+      "mao-dialectics/references/analytical-schema.md": "ea35f74b6b73b86b87c814a4669856d2852c0bdb973ba9de167262150faf7091",
+      "mao-dialectics/references/contradiction.md": "76c126d7b20a275f055f1cf16d9f5d2bf2224c959f6f236606785c4a3d70337f",
+      "mao-dialectics/references/methodology.md": "38b46469db1b9e33180bfdee64c31cb38c9fce1a629e633a881c3f3e1b9c59b4",
+      "mao-dialectics/references/practice.md": "b775f96ddc03b508c354d082e692dc610de73016e76373b0b89a01e4742af053",
+      "mao-dialectics/references/problem-routing.md": "ade65547eb6e9611fc0acb2cc1bf06a74b2414349256175a5ee63ab54556c754"
+    }
+  }
+]

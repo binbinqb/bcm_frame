@@ -1,0 +1,13 @@
+{
+  "mode": "bench",
+  "verified": false,
+  "note": "台架语义夹具（非通信矩阵）：只用于让 T12 的初值/Invalid 路径在台架 DBC 上可测。正式矩阵到位后换成矩阵解析器输出，verified=true。",
+  "signals": {
+    "BENCH_STATUS.SigLeU8": { "initial": 5 },
+    "BENCH_STATUS.SigLeEnum": { "invalid": 3 },
+    "BENCH_STATUS.SigBeU16": { "initial": 4660 },
+    "BENCH_STATUS.SigLeS12": { "initial": -100 },
+    "BENCH_CMD.CmdScaled": { "initial": 20 },
+    "BENCH_CMD.CmdEnum": { "invalid": 3 }
+  }
+}

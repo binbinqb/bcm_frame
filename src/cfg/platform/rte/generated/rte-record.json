@@ -1,0 +1,57 @@
+{
+  "checks": [
+    "SCHEMA",
+    "MODE",
+    "JOIN",
+    "DIR",
+    "IDENT",
+    "TYPE",
+    "SCALE",
+    "RANGE",
+    "WRITER",
+    "PRIORITY",
+    "LIFETIME",
+    "TX_POLICY",
+    "TASK",
+    "CAP",
+    "FEATURE"
+  ],
+  "counts": {
+    "ports": 11,
+    "slots": 5,
+    "tasks": 1,
+    "tx_bindings": 1,
+    "writers": 8
+  },
+  "inputs": {
+    "com_c": {
+      "path": "src/cfg/platform/periph/cfg_com.c",
+      "sha256": "f73cc2badd9cfb0ddd597e2d3ff17f4c97f22d6bd13297b090b07426ff478165"
+    },
+    "ports": {
+      "path": "src/cfg/platform/dbc/bench_ports.json",
+      "sha256": "2258f98db1c494f712474eea99f9e6e941c936effadcdc30bf21e5e41fd8f6f9"
+    },
+    "sig_model": {
+      "path": "src/cfg/platform/dbc/generated/sig-model.json",
+      "sha256": "dac7d5e6139f640cc701df04355a572dac5e8bcb32070a82f02196de02b0e0d8"
+    }
+  },
+  "mode": "bench",
+  "network": "bench",
+  "notes": [
+    "端口表不含 factor/offset/choices：换算与枚举名走 Sig_*（避免第二真源）",
+    "on_commit 是绑定级策略，已与 cfg_com 的 cycle_ms 交叉校验",
+    "v1 只实现 interface=DATA + backend=SIG；其它组合在生成期拒绝",
+    "快照/意图/副本的 RAM 由实现决定，不由本表声明"
+  ],
+  "outputs": {
+    "rte_cfg.c": "fd84667049141d8e4b06df43b94eb04f5f85bafd0398f96c065588279c35060e",
+    "rte_cfg.h": "1d0e70fc6ebbbd24179332a809963b35caa23f808cf9419eb1c416220453cfaf",
+    "rte_ext.c": "80b86e245c20642eb2c26de9387f28ba852be3e74ca3e503648aa2a507ab3d6a",
+    "rte_ext.h": "6f52df1182b47df74c751c74fd2c500ddf704ca746ef521f95c69e7555878d57"
+  },
+  "tool": "gen_rte.py",
+  "tool_version": "1.0.0",
+  "verified": false
+}
